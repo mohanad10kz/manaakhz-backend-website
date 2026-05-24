@@ -1,0 +1,51 @@
+{
+  "kind": "collectionType",
+  "collectionName": "designs",
+  "info": {
+    "singularName": "design",
+    "pluralName": "designs",
+    "displayName": "Design"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "title_ar": {
+      "type": "string"
+    },
+    "title_en": {
+      "type": "string"
+    },
+    "description_ar": {
+      "type": "text"
+    },
+    "description_en": {
+      "type": "text"
+    },
+    "slug": {
+      "type": "uid",
+      "targetField": "title_ar"
+    },
+    "category": {
+      "type": "enumeration",
+      "enum": [
+        "power",
+        "arduino",
+        "basic",
+        "other"
+      ]
+    },
+    "date": {
+      "type": "date"
+    },
+    "images": {
+      "type": "media",
+      "multiple": true,
+      "required": false,
+      "allowedTypes": [
+        "images"
+      ]
+    }
+  }
+}
