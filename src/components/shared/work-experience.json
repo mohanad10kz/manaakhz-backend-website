@@ -1,0 +1,40 @@
+{
+  "collectionName": "components_shared_work_experiences",
+  "info": {
+    "displayName": "WorkExperience",
+    "icon": "briefcase"
+  },
+  "options": {},
+  "attributes": {
+    "period_ar": {
+      "type": "string"
+    },
+    "period_en": {
+      "type": "string"
+    },
+    "place_ar": {
+      "type": "string"
+    },
+    "place_en": {
+      "type": "string"
+    },
+    "role_ar": {
+      "type": "string"
+    },
+    "role_en": {
+      "type": "string"
+    },
+    "description_ar": {
+      "type": "text"
+    },
+    "description_en": {
+      "type": "text"
+    },
+    "image": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": ["images"]
+    }
+  }
+}

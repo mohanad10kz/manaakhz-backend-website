@@ -4,14 +4,18 @@
   "info": {
     "singularName": "about",
     "pluralName": "abouts",
-    "displayName": "About"
+    "displayName": "About",
+    "description": ""
   },
   "options": {
     "draftAndPublish": true
   },
   "pluginOptions": {},
   "attributes": {
-    "name": {
+    "name_ar": {
+      "type": "string"
+    },
+    "name_en": {
       "type": "string"
     },
     "title_ar": {
@@ -29,11 +33,49 @@
     "birth_date": {
       "type": "date"
     },
-    "nationality": {
+    "birth_place_ar": {
       "type": "string"
     },
-    "skills": {
+    "birth_place_en": {
+      "type": "string"
+    },
+    "nationality_ar": {
+      "type": "string"
+    },
+    "nationality_en": {
+      "type": "string"
+    },
+    "marital_status_ar": {
+      "type": "string"
+    },
+    "marital_status_en": {
+      "type": "string"
+    },
+    "phone": {
+      "type": "string"
+    },
+    "education_ar": {
+      "type": "string"
+    },
+    "education_en": {
+      "type": "string"
+    },
+    "memberships_ar": {
       "type": "json"
+    },
+    "memberships_en": {
+      "type": "json"
+    },
+    "skills_ar": {
+      "type": "json"
+    },
+    "skills_en": {
+      "type": "json"
+    },
+    "experience": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.work-experience"
     },
     "photo": {
       "type": "media",
@@ -42,6 +84,9 @@
       "allowedTypes": [
         "images"
       ]
+    },
+    "social_links": {
+      "type": "json"
     }
   }
 }
