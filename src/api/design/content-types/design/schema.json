@@ -18,10 +18,10 @@
       "type": "string"
     },
     "description_ar": {
-      "type": "text"
+      "type": "blocks"
     },
     "description_en": {
-      "type": "text"
+      "type": "blocks"
     },
     "slug": {
       "type": "uid",
