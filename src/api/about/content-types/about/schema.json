@@ -87,6 +87,11 @@
     },
     "social_links": {
       "type": "json"
+    },
+    "languages": {
+      "type": "component",
+      "repeatable": true,
+      "component": "shared.language"
     }
   }
 }

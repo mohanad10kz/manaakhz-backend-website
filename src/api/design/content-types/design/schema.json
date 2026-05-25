@@ -28,13 +28,10 @@
       "targetField": "title_ar"
     },
     "category": {
-      "type": "enumeration",
-      "enum": [
-        "power",
-        "arduino",
-        "basic",
-        "other"
-      ]
+      "type": "relation",
+      "relation": "manyToOne",
+      "target": "api::category.category",
+      "required": false
     },
     "date": {
       "type": "date"
@@ -46,6 +43,10 @@
       "allowedTypes": [
         "images"
       ]
+    },
+    "videos": {
+      "type": "json",
+      "required": false
     }
   }
 }

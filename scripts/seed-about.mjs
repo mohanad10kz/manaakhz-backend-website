@@ -154,6 +154,22 @@ await post('/about', {
     'Alarm Systems',
     'Web Design',
   ]),
+  languages: [
+    {
+      name_ar: 'العربية',
+      name_en: 'Arabic',
+      level_ar: 'اللغة الأم',
+      level_en: 'Native',
+      percentage: 100,
+    },
+    {
+      name_ar: 'الإنجليزية',
+      name_en: 'English',
+      level_ar: 'جيد',
+      level_en: 'Good',
+      percentage: 65,
+    },
+  ],
   experience: experiences,
 })
 

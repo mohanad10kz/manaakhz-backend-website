@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_shared_languages",
+  "info": {
+    "displayName": "Language",
+    "icon": "globe"
+  },
+  "options": {},
+  "attributes": {
+    "name_ar": {
+      "type": "string",
+      "required": true
+    },
+    "name_en": {
+      "type": "string",
+      "required": true
+    },
+    "level_ar": {
+      "type": "string",
+      "required": true
+    },
+    "level_en": {
+      "type": "string",
+      "required": true
+    },
+    "percentage": {
+      "type": "integer",
+      "required": true,
+      "min": 0,
+      "max": 100
+    }
+  }
+}
