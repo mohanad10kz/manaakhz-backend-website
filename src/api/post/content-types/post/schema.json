@@ -12,20 +12,23 @@
   "pluginOptions": {},
   "attributes": {
     "title_ar": {
-      "type": "string"
+      "type": "string",
+      "required": true
     },
     "title_en": {
-      "type": "string"
+      "type": "string",
+      "required": true
     },
     "content_ar": {
-      "type": "richtext"
+      "type": "blocks"
     },
     "content_en": {
-      "type": "richtext"
+      "type": "blocks"
     },
     "slug": {
       "type": "uid",
-      "targetField": "title_ar"
+      "targetField": "title_ar",
+      "required": true
     },
     "date": {
       "type": "date"

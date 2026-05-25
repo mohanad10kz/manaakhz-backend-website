@@ -597,8 +597,8 @@ export interface ApiPostPost extends Struct.CollectionTypeSchema {
     draftAndPublish: true;
   };
   attributes: {
-    content_ar: Schema.Attribute.RichText;
-    content_en: Schema.Attribute.RichText;
+    content_ar: Schema.Attribute.Blocks;
+    content_en: Schema.Attribute.Blocks;
     createdAt: Schema.Attribute.DateTime;
     createdBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
@@ -608,10 +608,10 @@ export interface ApiPostPost extends Struct.CollectionTypeSchema {
     localizations: Schema.Attribute.Relation<'oneToMany', 'api::post.post'> &
       Schema.Attribute.Private;
     publishedAt: Schema.Attribute.DateTime;
-    slug: Schema.Attribute.UID<'title_ar'>;
+    slug: Schema.Attribute.UID<'title_ar'> & Schema.Attribute.Required;
     tags: Schema.Attribute.String;
-    title_ar: Schema.Attribute.String;
-    title_en: Schema.Attribute.String;
+    title_ar: Schema.Attribute.String & Schema.Attribute.Required;
+    title_en: Schema.Attribute.String & Schema.Attribute.Required;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;

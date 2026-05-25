@@ -3,7 +3,27 @@ import type { Core } from '@strapi/strapi';
 const config: Core.Config.Middlewares = [
   'strapi::logger',
   'strapi::errors',
-  'strapi::security',
+  {
+    name: 'strapi::security',
+    config: {
+      contentSecurityPolicy: {
+        useDefaults: true,
+        directives: {
+          'script-src': ["'self'", 'https://cdn.ckeditor.com'],
+          'connect-src': ["'self'", 'https://proxy-event.ckeditor.com'],
+          'img-src': [
+            "'self'",
+            'data:',
+            'blob:',
+            'https://market-assets.strapi.io',
+            'https://cdn.ckeditor.com',
+          ],
+          'media-src': ["'self'", 'data:', 'blob:'],
+          'frame-src': ["'self'", 'https://www.youtube.com', 'https://youtube.com'],
+        },
+      },
+    },
+  },
   {
     name: 'strapi::cors',
     config: {
