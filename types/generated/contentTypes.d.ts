@@ -522,7 +522,7 @@ export interface ApiCategoryCategory extends Struct.CollectionTypeSchema {
 export interface ApiContactInfoContactInfo extends Struct.SingleTypeSchema {
   collectionName: 'contact_infos';
   info: {
-    displayName: 'ContactInfo';
+    displayName: 'Contact Info';
     pluralName: 'contact-infos';
     singularName: 'contact-info';
   };
@@ -542,11 +542,13 @@ export interface ApiContactInfoContactInfo extends Struct.SingleTypeSchema {
       Schema.Attribute.Private;
     location_ar: Schema.Attribute.String;
     location_en: Schema.Attribute.String;
-    phone: Schema.Attribute.String;
+    phones: Schema.Attribute.Component<'contact.phone', true>;
     publishedAt: Schema.Attribute.DateTime;
+    social_links: Schema.Attribute.Component<'contact.social-link', true>;
     updatedAt: Schema.Attribute.DateTime;
     updatedBy: Schema.Attribute.Relation<'oneToOne', 'admin::user'> &
       Schema.Attribute.Private;
+    whatsapp_number: Schema.Attribute.String & Schema.Attribute.Required;
   };
 }
 

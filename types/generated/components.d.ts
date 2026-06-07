@@ -1,5 +1,34 @@
 import type { Schema, Struct } from '@strapi/strapi';
 
+export interface ContactPhone extends Struct.ComponentSchema {
+  collectionName: 'components_contact_phones';
+  info: {
+    displayName: 'Phone';
+    icon: 'phone';
+  };
+  attributes: {
+    label_ar: Schema.Attribute.String;
+    label_en: Schema.Attribute.String;
+    number: Schema.Attribute.String & Schema.Attribute.Required;
+  };
+}
+
+export interface ContactSocialLink extends Struct.ComponentSchema {
+  collectionName: 'components_contact_social_links';
+  info: {
+    displayName: 'Social Link';
+    icon: 'earth';
+  };
+  attributes: {
+    label: Schema.Attribute.String;
+    platform: Schema.Attribute.Enumeration<
+      ['whatsapp', 'facebook', 'youtube']
+    > &
+      Schema.Attribute.Required;
+    url: Schema.Attribute.String & Schema.Attribute.Required;
+  };
+}
+
 export interface SharedLanguage extends Struct.ComponentSchema {
   collectionName: 'components_shared_languages';
   info: {
@@ -45,6 +74,8 @@ export interface SharedWorkExperience extends Struct.ComponentSchema {
 declare module '@strapi/strapi' {
   export module Public {
     export interface ComponentSchemas {
+      'contact.phone': ContactPhone;
+      'contact.social-link': ContactSocialLink;
       'shared.language': SharedLanguage;
       'shared.work-experience': SharedWorkExperience;
     }
