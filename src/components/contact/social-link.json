@@ -1,0 +1,21 @@
+{
+  "collectionName": "components_contact_social_links",
+  "info": {
+    "displayName": "Social Link",
+    "icon": "earth"
+  },
+  "attributes": {
+    "platform": {
+      "type": "enumeration",
+      "enum": ["whatsapp", "facebook", "youtube"],
+      "required": true
+    },
+    "url": {
+      "type": "string",
+      "required": true
+    },
+    "label": {
+      "type": "string"
+    }
+  }
+}
